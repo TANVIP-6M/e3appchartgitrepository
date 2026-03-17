@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  e3appchart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-03-17T20:49:35.6333913+05:30"
+    description: creating helm chart for my application that is titan
+    digest: a1672dac32d448bdb237abc8bed8f526fd8152d173c66cfb74c293fc7332541d
+    name: e3appchart
+    type: application
+    urls:
+    - e3appchart-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-17T20:49:35.6225068+05:30"
